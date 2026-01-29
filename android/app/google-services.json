@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "944444709197",
+    "project_id": "chat-app-f7f6e",
+    "storage_bucket": "chat-app-f7f6e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:944444709197:android:31942c7d99f1140a2ebf04",
+        "android_client_info": {
+          "package_name": "com.example.jg_chat"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "944444709197-0ebfl8a8ki937ri3q8a7co5c64ar0edp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJiE5ktKTIHX70jgTWPPw40hcs5NN9Hw4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "944444709197-0ebfl8a8ki937ri3q8a7co5c64ar0edp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "944444709197-23fhd4bbhm52soe9k6csmie57sir1t6d.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.wonjongseo.chatApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
